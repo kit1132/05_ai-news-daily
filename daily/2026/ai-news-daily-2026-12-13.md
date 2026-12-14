@@ -59,7 +59,7 @@
   - Decision models（12/12・public preview・全プラン）: Copilot SDK の `decisions.ask` と `copilot -p --decision` で、はい／いいえ・選択・採点の答えを確率つきで得られる
 
 出典:
-- https://blog.github.com/changelog/2026-12-01-targeted-organization-model-rules-are-closing-down/
+- https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/
 - https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
 - https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/
 - https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/

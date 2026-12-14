@@ -44,8 +44,8 @@
 - 規模: 6月のベータ以降、週に2万以上の組織（100か国以上）が使っている。前日 12/7 には、Slack から GitHub リポジトリを読み取り専用で参照させる設定を管理者が使えるようにしている
 
 出典:
-- https://claude.com/resources/articles/claude-tag-generally-available
-- https://claude.com/changelog/claude-tag-is-generally-available
+- https://claude.com/resources/articles/claude-tag-generally-available-in-slack
+- https://claude.com/changelog/claude-tag-in-slack-is-generally-available
 - https://claude.com/changelog/claude-tag-read-only-github-access
 
 ## カテゴリ別まとめ
