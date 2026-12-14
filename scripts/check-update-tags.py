@@ -8,6 +8,7 @@
 
 from __future__ import annotations
 
+import contextlib
 import json
 import re
 import subprocess
@@ -223,24 +224,45 @@ def report(paths: list[Path]) -> int:
     return 1 if failed else 0
 
 
+def emit_hook_allow() -> None:
+    json.dump(
+        {
+            "permission": "allow",
+            "hookSpecificOutput": {
+                "hookEventName": "PreToolUse",
+                "permissionDecision": "allow",
+            },
+        },
+        sys.stdout,
+        ensure_ascii=False,
+    )
+    sys.stdout.write("\n")
+
+
 def run_hook() -> int:
     raw = sys.stdin.read()
     if not raw.strip():
+        emit_hook_allow()
         return 0
     try:
         payload = json.loads(raw)
     except json.JSONDecodeError:
+        emit_hook_allow()
         return 0
     tool_input = payload.get("tool_input") or {}
     command = tool_input.get("command") or tool_input.get("cmd") or ""
     if not isinstance(command, str):
+        emit_hook_allow()
         return 0
     if not re.search(r"\bgit\s+(commit|push)\b", command):
+        emit_hook_allow()
         return 0
-    code = report(hook_targets(command))
+    with contextlib.redirect_stdout(sys.stderr):
+        code = report(hook_targets(command))
     if code != 0:
         print("不一致のままコミット・push しない。対象行を直してからやり直す。", file=sys.stderr)
         return 2
+    emit_hook_allow()
     return 0
 
 
