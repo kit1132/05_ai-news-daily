@@ -79,7 +79,7 @@
 ### Microsoft 365 Copilot / Copilot Studio
 
 - **Grok の SpaceXSI サブプロセッサー設定**（ハイライト1参照）
-- [新機能] **Copilot Studio のエージェントトリガー GA** — Microsoft が、Microsoft Copilot ハーネスのエージェントを SharePoint の項目作成・メール受信・スケジュールなどのイベントで自律実行させるトリガーを 12/15 に GA にした（MC1595428）。管理者の操作は不要だが、自律実行はクレジットを消費するので、権限・監視・使用コストの管理が要ると明記している。https://mc.merill.net/message/MC1595428
+- [新機能] **Copilot Studio のエージェントトリガー GA** — Microsoft が、Microsoft Copilot ハーネスのエージェントを SharePoint の項目作成・メール受信・スケジュールなどのイベントで自律実行させるトリガーを 12/15 に GA にした（MC1595428）。管理者の操作は不要だが、権限・監視・使用コストの管理が要ると書いている。自律実行の利用分がクレジットで課金されることは、Learn の手順ページに書かれている。https://mc.merill.net/message/MC1595428 / https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger
 - [新機能] **M365 Copilot Release Notes の December 15 バッチ** — Microsoft が Release Notes に 12/2〜12/15 リリースの38項目を加えた（12/1 以来の更新）。主な項目は次のとおり。https://learn.microsoft.com/en-us/copilot/improve/release-notes
   - Outlook モバイル: 未読メールの要約から、フラグ・アーカイブ・削除・返信の下書きまで音声で操作できる
   - Researcher: レポートを PowerPoint・PDF・インフォグラフィック・Audio Overview へ書き出せる
