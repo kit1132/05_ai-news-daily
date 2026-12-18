@@ -13,6 +13,10 @@
 - `index.html` — 統合ビューア（https://kit1132.github.io/01_ai-news-Master/ ）へのリダイレクト。実体は 01_ai-news-Master/index.html にある。**このファイルは編集不要**
 - `files.json` — ビューアが参照するファイル一覧（新しい順、パスはルートからの相対）
 - `.nojekyll` — GitHub Pages の Jekyll 処理を無効化
+- `scripts/check-update-tags.py` — 更新タグの機械検査（2026-09-24 以降の日次・分野ダイジェストが対象）
+- `tests/` — `check-update-tags.py` の単体テスト（逆順許可の3組、`--hook` の標準出力）。実行: `python3 -m unittest discover -s tests -v`
+- `.claude/settings.json` — PreToolUse フック。`git commit` / `git push` の前に `check-update-tags.py --hook` を走らせ、不合格なら止める
+- `.github/workflows/check-update-tags.yml` — `daily/` などの変更が main に push されたとき、単体テストと更新タグ検査を流す警報（commit 前に止める本体は上のフック）
 
 ## 実行環境
 
