@@ -142,8 +142,8 @@
 
 ### 市場・政策
 
-- [セキュリティ+動向] **耐量子暗号への早期移行** — NSA・CISA・ONCD が 12/3、最新の AI システムが暗号の基盤となる数学の問題を解けるとの報告を米国企業から受け、耐量子暗号（PQC）への早期移行を求める共同声明を出した。差し迫った広範な脅威は無いとしている
-  - 支持: Anthropic・Amazon・Apple・Cloudflare・Google・Microsoft・OpenAI・Oracle が 12/2 に支持声明を出した。具体的な期限や自社製品の変更は書かれていない
+- [セキュリティ+動向] **耐量子暗号への早期移行** — NSA・CISA・ONCD が 12/2、最新の AI システムが暗号の基盤となる数学の問題を解けるとの報告を米国企業から受け、耐量子暗号（PQC）への早期移行を求める共同声明を出した。差し迫った広範な脅威は無いとしている
+  - 支持: Anthropic・Amazon・Apple・Cloudflare・Google・Meta・Microsoft・OpenAI・Oracle が 12/2 に支持声明を出した。具体的な期限や自社製品の変更は書かれていない
   - Anthropic は、審査中で未展開の署名方式 HAWK に理論上の弱点を見つけたが、本番システムへの影響は無いと説明した
   - https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/
   - https://www.anthropic.com/news/joint-statement-post-quantum-cryptography

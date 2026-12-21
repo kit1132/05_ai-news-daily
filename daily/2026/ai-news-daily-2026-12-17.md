@@ -16,7 +16,7 @@
 
 出典:
 - https://mc.merill.net/message/MC1595002
-- https://techcommunity.microsoft.com/blog/microsoft365copilotblog/4582112
+- https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112
 - https://learn.microsoft.com/en-us/copilot/implement/spacexsi-subprocessor
 
 ### 2. [破壊的変更+新機能] Claude Code `2.1.348` / `2.1.349` で、`git status` などが確認つきになり、サンドボックスはシェルの起動ファイルを読まず、`MEMORY.md` は「必ず従う指示」ではなくなった — 権限ルール・シェル設定・メモリに頼った手順は見直しが要る
@@ -86,9 +86,9 @@
   - M365 Copilot モバイルの Record: 対面の会話や音声メモを最大120分録音し、文字起こしと要約を作る
   - Copilot Studio のワークフロー: MCP 準拠のツールをワークフローの中から呼べる
   - 管理: Copilot アプリの組織ロゴ表示（Branded footer）、Copilot Dashboard の満足度指標、Agent Access Insights、Trello・Zendesk Tickets のコネクタ
-- [新機能] **Plugin Registry が Word・Excel で GA** — Microsoft が、Copilot アプリと Cowork のプラグインを Word と Excel の中からも使えるようにした（TC 4582076・12/15）。IT が1回承認すれば各アプリで使え、PowerPoint は12月末までに展開を終える（MC1578590 は 12/4 既報）。https://techcommunity.microsoft.com/blog/microsoft365copilotblog/4582076
+- [新機能] **Plugin Registry が Word・Excel で GA** — Microsoft が、Copilot アプリと Cowork のプラグインを Word と Excel の中からも使えるようにした（TC 4582076・12/15）。IT が1回承認すれば各アプリで使え、PowerPoint は12月末までに展開を終える（MC1578590 は 12/4 既報）。https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/your-plugins-available-across-all-apps/4582076
 - [仕様] **Copilot の Web 検索ポリシーの3択** — Microsoft の Learn が、管理者が「Allow web search in Copilot」で Web 検索を「両方で有効」「両方で無効」「Work モードだけ無効」から選べると明記した（`ms.date` 12/15）。3つ目を選ぶと、Researcher と Cowork でも Web 検索が無効になる。https://learn.microsoft.com/en-us/copilot/plan/manage-public-web-access
-- [動向] **Agent 365 の Connected Platforms** — Microsoft が、Agent 365 の管理者が Salesforce Agentforce・Amazon AgentCore・Google Vertex AI・ServiceNow など11基盤のエージェントを M365 のレジストリに同期できるようにした（TC 4582058・12/16）。同期したエージェントには Microsoft Entra Agent ID が自動で付き、活動の監視はプレビューのまま。https://techcommunity.microsoft.com/blog/agent-365-blog/4582058
+- [動向] **Agent 365 の Connected Platforms** — Microsoft が、Agent 365 の管理者が Salesforce Agentforce・Amazon AgentCore・Google Vertex AI・ServiceNow など11基盤のエージェントを M365 のレジストリに同期できるようにした（TC 4582058・12/16）。同期したエージェントには Microsoft Entra Agent ID が自動で付き、活動の監視はプレビューのまま。URL 未確認
 - [予定] **Roadmap 12/16 バッチ** — Microsoft が Roadmap に14件を起票し、Copilot 関係は3件だった。Agent 365 FinOps（583100・April CY2027）は、エージェントの AI 価値とタスク完了率を費用と並べて見る Cost タブを加える。ほかは SharePoint の Prompt Gallery（583101）と Learning Agent（579904・December CY2026）。https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583100
 - [観測] **Copilot Studio の Learn 改訂** — Learn が 12/16 に What's New・モデル表・ガイダンスハブを改訂した。What's New の November 節には Customer Conversation ハーネスの GA（11/19 既報の反映）が加わり、December 節はまだ無い。ガイダンスハブには Agent Change Tracker の記事と運用センターの参照アーキテクチャが加わった。課金表示・`cowork-admin-governance`・Partner Center 12月も改訂されたが、ライセンスの変更は無い。https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/whats-new
 

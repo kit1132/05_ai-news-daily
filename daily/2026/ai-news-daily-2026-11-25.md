@@ -16,7 +16,7 @@ Google が Workspace の MCP サーバーと CLI を GA にし、外部 AI エ�
 - 識別: 外部 AI エージェントは OAuth で自分を名乗る必要があり、OAuth クライアントに `is_agentic` を付けられる。新しい Workspace AI Tools Addendum は API 由来データの長期保存とスクレイピングを禁じる
 
 出典:
-- http://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html
+- https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html
 
 ### 2. [破壊的変更+予定] GitHub が 12/1 から使用量レポートに `user_id` 列を加える — 列の位置で読む Copilot の使用量集計は、残り6日で見出し名で読むよう直さないと12月分から列がずれる
 
@@ -133,7 +133,7 @@ Google が Workspace の MCP サーバーと CLI を GA にし、外部 AI エ�
 
 - **Workspace の MCP サーバーと CLI の GA**（ハイライト1参照）
 - [新機能] **Gemini Notebook の Flashcards** — Google が 11/24、Gemini Notebook の Flashcards に学習向けの機能を追加した（Master）
-  - http://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html
+  - https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html
 - [観測] **Gemini API changelog に届かない** — Gemini API changelog は転送先 `aistudio.google.com` に届かないままである。Gemini アプリ（11/19 Computer use）は動いていない（Master・B-088）
 
 ### 開発ツール・エージェント
