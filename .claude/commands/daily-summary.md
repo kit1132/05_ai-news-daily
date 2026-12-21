@@ -46,12 +46,16 @@ https://raw.githubusercontent.com/kit1132/02_ai-news-Copilot/main/digests/<YYYY>
    ```
 2. 出力先 `daily/<YYYY>/ai-news-daily-<DATE>.md` が既に存在する場合は、何も変更せず「本日分は生成済み」と通知して終了する（後述の欠損リカバリは実施してよい）
 3. **欠損リカバリ**: 前日のサマリー `daily/<YYYY>/ai-news-daily-<前日DATE>.md` の冒頭注記に欠損ソースが記録されている場合、そのソースの前日分ダイジェストが現在は取得できるか確認する
-   - 取得できる場合: 前日のサマリーを全ソースで再生成して**上書きする**（欠損リカバリに限り上書きを許可）。冒頭注記を「Nソース統合」に更新し、`Regenerate AI news daily summary for <前日DATE> (missing source recovered)` として当日分とは別にコミットする
+   - 取得できる場合: 前日のサマリーを全ソースで再生成して**上書きする**（欠損リカバリに限り上書きを許可）。冒頭注記を「Nソース統合」に更新し、手順5の `QUALITY.md` の確認を同じく行ってから、`Regenerate AI news daily summary for <前日DATE> (missing source recovered)` として当日分とは別にコミットする
    - 取得できない場合: 当日サマリーの改善メモに「<リポ名> の <前日DATE> 分は依然欠損（ソース側ルーチンの実行失敗の可能性、要確認）」と記録する
 4. 3ソースの当日ダイジェストを読み取る。取得できないソースは「欠損」として記録する
    - **3ソース全欠損**: 生成を中止し、その旨を通知して終了
    - **一部欠損**: 取得できたソースのみで生成し、冒頭の注記に欠損ソースを明記
 5. 下記フォーマットに従い日次サマリーを生成し、`daily/<YYYY>/ai-news-daily-<DATE>.md` に保存する
+   - 更新タグの検査の前に、01 の `QUALITY.md` を次で読み、§5 の手順どおりに7項目を確かめる。読めないときは生成を止めずに進め、改善メモに「QUALITY.md を読めず」と1行書く
+     ```
+     curl -fsS https://raw.githubusercontent.com/kit1132/01_ai-news-Master/main/QUALITY.md
+     ```
    - 保存前に更新タグの検査を実行する。終了コードが 0 になるまで直す。0 でないままコミットしない。`git commit` と `git push` は検査フックも止める
      ```
      python3 scripts/check-update-tags.py daily/<YYYY>/ai-news-daily-<DATE>.md
