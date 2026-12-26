@@ -45,6 +45,28 @@
 
 - https://github.com/stablyai/orca/releases/tag/v1.4.323
 
+### 4. [新機能] PowerPoint の資料からナレーション付きの動画を作れる — 台本と音声を別に用意しなくても、スライドとノートから MP4 になる
+
+**要点**: M365 Copilot が、PowerPoint のスライドとスピーカーノートから台本と音声を作り、ナレーション付きの MP4 を書き出せるようになる。説明動画の台本と音声は自分で用意するという前提が変わり、手元の資料から動画にできる。展開は12月下旬に始まり、1月中旬に終わる予定である。
+
+**詳細**: MC1605705（12/24）による。
+- 使い方: デスクトップ版（Windows・Mac）の「Record」タブから「Export to Video」の「Enhanced with Copilot」を選ぶ
+- 前提: M365 Copilot ライセンスと Clipchamp が要り、資料は OneDrive か SharePoint に保存しておく
+
+- https://mc.merill.net/message/MC1605705
+
+### 5. [セキュリティ] 金融機関への5日間の AI 攻撃は、推論費が約30ドルだった — 大量のトークンを使う攻撃が、少額で続けられていた
+
+**要点**: Microsoft が 12/23、攻撃者のサーバー数百台を分析した結果を公表した。金融機関の25ホストを狙った5日間の AI 攻撃は、約16億トークンを使っても推論費が約30ドルだった。大量のトークンを使う攻撃には相応の費用が掛かる、とは限らなくなった。
+
+**詳細**:
+- 分析の対象: 外部から見える状態になっていた攻撃者のサーバー
+- 安さの理由: 入力トークンの約95%がキャッシュで処理されていた。使われたのは DeepSeek 系の2モデル
+- 被害: 別の事例では、ARTEX（12/25 既報）で金融機関1社から約1,925万件が9分で持ち出されたと記録されていた
+- 限界: エージェントは指示を取り違え、結果を捏造することもあった
+
+- https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/
+
 ## カテゴリ別まとめ
 
 ### Anthropic / Claude
@@ -79,10 +101,7 @@
   - 高速モード: Opus 5.6 と Fable 5.2 では `Fast` も選べる
   - https://learn.microsoft.com/en-us/copilot/cowork/cowork-models
   - https://learn.microsoft.com/en-us/copilot/cowork/whats-new
-- [新機能] **PowerPoint からの動画生成** — M365 Copilot が、スライドとスピーカーノートから台本と音声を作り、ナレーション付きの MP4 を書き出せるようになる（MC1605705・12/24）。展開は12月下旬に始まり、1月中旬に終わる予定
-  - 使い方: デスクトップ版（Windows・Mac）の「Record」タブから「Export to Video」の「Enhanced with Copilot」を選ぶ
-  - 前提: M365 Copilot ライセンスと Clipchamp が要り、資料は OneDrive か SharePoint に保存しておく
-  - https://mc.merill.net/message/MC1605705
+- **PowerPoint からの動画生成**（ハイライト4参照）
 - [予定] **Teams イベントの AI 要約ページ** — 主催者は2027年1月下旬から、イベント後に文字起こしから Event Highlights を作り、編集して公開できるようになる（MC1605704・12/24）。要約・主な話題・質疑を載せ、参加者には元のイベント詳細に代えて表示する。M365 Copilot の顧客が対象になる
   - https://mc.merill.net/message/MC1605704
 - [新機能] **Copilot for JetBrains の続報** — GitHub の 12/24 の更新（12/25 既報）には、MCP と共有セッションの改善も含まれていた
@@ -156,11 +175,7 @@
   - 未解明: 影響を受けた顧客の数と、一部の Azure 環境で認証情報が悪用された件との関係
   - KeepMIRAI: 12/18 からの停止が続き、再開の時期は出ていない
   - https://fixer.co.jp/news/2026/12/2026_1225_001_information/
-- [セキュリティ] **金融機関への AI 攻撃の費用** — Microsoft が 12/23、攻撃者のサーバー数百台を分析し、金融機関の25ホストを狙った5日間の AI 攻撃の推論費は約30ドルだったと公表した。使ったのは約16億トークンである
-  - 安さの理由: 入力トークンの約95%がキャッシュで処理されていた。使われたのは DeepSeek 系の2モデル
-  - 被害: 別の事例では、ARTEX（12/25 既報）で金融機関1社から約1,925万件が9分で持ち出されたと記録されていた
-  - 限界: エージェントは指示を取り違え、結果を捏造することもあった
-  - https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/
+- **金融機関への AI 攻撃の費用**（ハイライト5参照）
 - [セキュリティ] **韓国の税関申告サイトの情報漏えい** — 韓国関税庁が 12/25、入国時の申告サイトから約86万人分の情報が漏れたおそれがあると発表した。AI を使った疑いのある侵入を 12/22 に検知した。日本語版もあり、訪韓した日本人が含まれる可能性がある。国籍の内訳と、AI によると判断した根拠は公表されていない（二次のみ）
   - 漏れた可能性がある項目: 氏名、生年月日、旅券番号の先頭3文字、申告内容の一部、同行家族の人数
   - https://en.sedaily.com/business/2026/12/25/korea-customs-says-ai-hack-of-traveler-declaration-site-may
